@@ -1,6 +1,6 @@
 # Chess – Fun Games With Friends
 
-Chess for Fun Games With Friends. The game page is served by the website itself at https://chris2pr.com/play/chess/ (listed on https://chris2pr.com/games/chess/). This server, at https://chess.chris2pr.com/, is only needed for online play (friend rooms and quick match); bots and same-screen work without it.
+Chess for Fun Games With Friends. The game page is served by the website itself at https://chris2pr.com/play/chess/ (listed on https://chris2pr.com/games/chess/). This server, at https://fgwf-chess.onrender.com/ (Render service `fgwf-chess`, free plan), is only needed for online play (friend rooms and quick match); bots and same-screen work without it.
 
 When you change the game, copy `index.html`, `engine.js`, `fgwf-ads.js`, `favicon.svg`, `LICENSE.txt` and `fonts/` into the website's `play/chess/` folder as well, and redeploy this server.
 
@@ -21,9 +21,7 @@ npm test              # rules check + two simulated online players
 ## Put it online (Render, like QuizRush and Cart Rush)
 1. Create a GitHub repository (for example `CHESS`) and upload every file and folder here.
 2. On render.com: **New → Web Service** → pick the repository. Runtime **Node**, build command `npm install`, start command `npm start`, plan **Free**. (Or **New → Blueprint**: it reads `render.yaml`.)
-3. In the service: **Settings → Custom Domains → Add** `chess.chris2pr.com`. Render shows a CNAME target such as `fgwf-chess.onrender.com`.
-4. Where chris2pr.com's DNS is managed, add a **CNAME** record: name `chess`, value the target from step 3. Wait a few minutes for HTTPS.
-5. The game page on chris2pr.com already sends online requests to `https://chess.chris2pr.com/`; once the domain works, online play works there.
+3. No custom domain is needed: the game page lives on chris2pr.com and sends online requests to `https://fgwf-chess.onrender.com/` (see `API` in `index.html`). If the service gets another address, change `API` there and in the website's `play/chess/index.html`.
 
 The free Render plan sleeps when nobody plays; the first visit can take up to a minute to wake it, like the other games. Online rooms live in memory, so a restart ends games in progress. Keep `numInstances: 1`.
 

@@ -438,8 +438,8 @@ function toMenu() {
 }
 
 /* ---------- online ---------- */
-// On chris2pr.com the page is static; online play talks to the game server on chess.chris2pr.com.
-const API = /(^|\.)chris2pr\.com$/.test(location.hostname) && location.hostname !== 'chess.chris2pr.com' ? 'https://chess.chris2pr.com/' : '';
+// On chris2pr.com the page is static; online play talks to the game server on Render.
+const API = /(^|\.)chris2pr\.com$/.test(location.hostname) ? 'https://fgwf-chess.onrender.com/' : '';
 async function api(route, body) {
   let r;
   try { r = await fetch(API + 'api/' + route, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }); }
