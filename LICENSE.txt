@@ -1,0 +1,9 @@
+Chess – Fun Games With Friends (https://chess.chris2pr.com/)
+Copyright (c) 2026 Krishna Sapkota. All rights reserved.
+
+The game code (index.html, engine.js, server.js, fgwf-ads.js) and the chess piece
+drawings were written for Fun Games With Friends. They do not copy any other chess
+program, chess engine or piece set. The rules of chess are not owned by anyone.
+
+Fonts: Cinzel and Inter, used under the SIL Open Font License 1.1 (see fonts/OFL.txt),
+which allows use in commercial and ad-supported websites.

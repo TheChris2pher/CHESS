@@ -1,0 +1,1 @@
+{"name":"fgwf-chess","version":"1.0.0","private":true,"description":"Chess for Fun Games With Friends: bots 100-3000, friend rooms, quick match, same screen","scripts":{"start":"node server.js","test":"node test.js"},"engines":{"node":">=18"}}
